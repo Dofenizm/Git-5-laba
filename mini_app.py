@@ -22,7 +22,11 @@ def alpha_demo() -> None:
 
 # ===== BRANCH BETA AREA =====
 def beta_demo() -> None:
-    beta_items = ["beta slot is ready"]
+    beta_items = [
+        "write short note",
+        "rename draft",
+        "archive copy",
+    ]
     print_items("Beta demo", beta_items)
 
 
