@@ -29,9 +29,14 @@ def build_beta_items() -> list[str]:
     ]
 
 
+def beta_preview(items: list[str]) -> str:
+    return ", ".join(items)
+
+
 def beta_demo() -> None:
     beta_items = build_beta_items()
     print_items("Beta demo", beta_items)
+    print(f"Beta preview: {beta_preview(beta_items)}")
 
 
 # ===== BRANCH GAMMA AREA =====
