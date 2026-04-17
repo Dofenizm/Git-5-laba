@@ -23,9 +23,14 @@ def build_alpha_items() -> list[str]:
     ]
 
 
+def alpha_summary(items: list[str]) -> str:
+    return f"Alpha total tasks: {len(items)}"
+
+
 def alpha_demo() -> None:
     alpha_items = build_alpha_items()
     print_items("Alpha demo", alpha_items)
+    print(alpha_summary(alpha_items))
 
 
 # ===== BRANCH BETA AREA =====
