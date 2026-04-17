@@ -39,9 +39,14 @@ def gamma_summary(items: list[str]) -> str:
     return f"Gamma steps: {len(items)}"
 
 
+def gamma_first_step(items: list[str]) -> str:
+    return items[0]
+
+
 def gamma_demo() -> None:
     gamma_items = build_gamma_items()
     print_items("Gamma demo", gamma_items)
+    print(f"Gamma first step: {gamma_first_step(gamma_items)}")
     print(gamma_summary(gamma_items))
 
 
