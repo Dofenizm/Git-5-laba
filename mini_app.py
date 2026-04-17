@@ -15,12 +15,16 @@ def print_items(name: str, items: list[str]) -> None:
 
 
 # ===== BRANCH ALPHA AREA =====
-def alpha_demo() -> None:
-    alpha_items = [
+def build_alpha_items() -> list[str]:
+    return [
         "open project",
         "run smoke test",
         "check pending notes",
     ]
+
+
+def alpha_demo() -> None:
+    alpha_items = build_alpha_items()
     print_items("Alpha demo", alpha_items)
 
 
