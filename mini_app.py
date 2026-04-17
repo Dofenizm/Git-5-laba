@@ -27,12 +27,16 @@ def beta_demo() -> None:
 
 
 # ===== BRANCH GAMMA AREA =====
-def gamma_demo() -> None:
-    gamma_items = [
+def build_gamma_items() -> list[str]:
+    return [
         "start timer",
         "take short break",
         "stop timer",
     ]
+
+
+def gamma_demo() -> None:
+    gamma_items = build_gamma_items()
     print_items("Gamma demo", gamma_items)
 
 
